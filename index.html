@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Big Red Volleyball HQ</title>
+<meta name="claude:search" content="A fan hub for Nebraska Cornhuskers women's volleyball in scarlet and cream. Find live streams and replays on YouTube, browse every season back to 1975 with game-by-game results and set scores, look up the current roster, and refresh the data for a new season. Dark, sleek, mobile-friendly sports app.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--scarlet:#d00000;--scarlet-hi:#f0202a;--scarlet-lo:#8f0000;--cream:#fdf2d0;--ink:#0d0d0e;--panel:#161617;--panel2:#1e1e20;--line:#2c2c2f;--muted:#a9a49b;--win:#53d18b;--loss:#ff6b6b;
+--disp:'Barlow Condensed','Arial Narrow',Impact,sans-serif;--body:'Inter',system-ui,-apple-system,Segoe UI,Roboto,sans-serif;--r:16px}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font:15px/1.5 var(--body);min-height:100vh;
+background-image:radial-gradient(900px 420px at 50% -120px,rgba(208,0,0,.35),transparent 70%)}
+h1,h2,h3{font-family:var(--disp);text-transform:uppercase;letter-spacing:.02em;margin:0;line-height:1}
+a{color:var(--cream)}button{font:inherit;color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:30;background:rgba(13,13,14,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.top-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:14px;padding:10px 16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;flex:1;min-width:0}
+.brand svg{flex:none}
+.brand b{font-family:var(--disp);font-size:26px;letter-spacing:.03em;text-transform:uppercase;font-weight:800;white-space:nowrap}
+.brand b i{font-style:normal;color:var(--scarlet-hi)}
+.brand small{display:block;font-size:10.5px;letter-spacing:.18em;color:var(--muted);text-transform:uppercase;margin-top:1px}
+.dnav{display:none;gap:4px}
+.dnav a{font-family:var(--disp);font-weight:600;font-size:18px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;padding:8px 14px;border-radius:999px;color:var(--muted);transition:.15s}
+.dnav a:hover{color:var(--cream)}
+.dnav a.on{background:var(--scarlet);color:#fff}
+.ibtn{border:1px solid var(--line);background:var(--panel);border-radius:999px;height:38px;min-width:38px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;font-weight:600;font-size:13px;position:relative}
+.ibtn:hover{border-color:#555}
+.ibtn .dot{position:absolute;top:5px;right:6px;width:9px;height:9px;border-radius:50%;background:var(--scarlet-hi);box-shadow:0 0 0 2px var(--ink)}
+.bnav{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;background:rgba(18,18,19,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+.bnav a{flex:1;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:2px;padding:6px 0;border-radius:12px;color:var(--muted);font-size:11px;font-weight:600;letter-spacing:.04em}
+.bnav a svg{width:22px;height:22px}
+.bnav a.on{color:#fff}.bnav a.on svg{color:var(--scarlet-hi)}
+@media(max-width:480px){.u-t{display:none}.brand small{display:none}.brand b{font-size:19px}.brand svg{width:30px;height:30px}.top-in{gap:8px;padding:10px 12px}}
+.ibtn{flex:none}
+@media(min-width:820px){.dnav{display:flex}.bnav{display:none}.brand small{display:block}}
+main{max-width:1120px;margin:0 auto;padding:20px 16px calc(96px + env(safe-area-inset-bottom))}
+@media(min-width:820px){main{padding-bottom:60px}}
+.view{display:none}.view.on{display:block;animation:fade .25s ease}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin:30px 0 14px}
+.sec-h h2{font-size:30px}
+.sec-h p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;text-decoration:none;font-weight:700;font-size:14px;padding:11px 18px;border-radius:999px;background:linear-gradient(180deg,var(--scarlet-hi),var(--scarlet));color:#fff;box-shadow:0 6px 20px -8px rgba(240,32,42,.8);transition:.15s}
+.btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
+.btn.ghost{background:var(--panel2);box-shadow:none;border:1px solid var(--line);color:var(--cream)}
+.btn.ghost:hover{border-color:#5a5a5e}
+.btn.cream{background:var(--cream);color:#2a0000;box-shadow:none}
+.btn.sm{padding:7px 13px;font-size:12.5px}
+.btn:disabled{opacity:.5;cursor:default;transform:none}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:7px 13px;border-radius:999px;font-size:13px;font-weight:600;cursor:pointer;transition:.15s}
+.chip:hover{color:var(--cream);border-color:#555}
+.chip.on{background:var(--cream);color:#2a0000;border-color:var(--cream)}
+.note{font-size:12.5px;color:var(--muted)}
+.pill{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted)}
+.pill.red{background:rgba(208,0,0,.18);border-color:rgba(240,32,42,.45);color:#ffb3b3}
+.pill.gold{background:var(--cream);color:#3a0000;border-color:var(--cream)}
+.grid{display:grid;gap:14px}
+.g2{grid-template-columns:1fr}.g3{grid-template-columns:1fr}.g4{grid-template-columns:repeat(2,1fr)}
+@media(min-width:720px){.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}}
+input[type=text],input[type=search],input[type=number],input[type=date],input[type=password],select,textarea{width:100%;background:var(--panel2);border:1px solid var(--line);color:var(--cream);border-radius:12px;padding:11px 13px;font:inherit;font-size:14px;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--scarlet-hi)}
+textarea{min-height:110px;resize:vertical;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:12px}
+label.f{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:5px}
+.toast{position:fixed;left:50%;bottom:calc(86px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--cream);color:#2a0000;font-weight:600;padding:10px 18px;border-radius:999px;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.5);max-width:90vw;font-size:13.5px}
+.foot{max-width:1120px;margin:10px auto 0;padding:0 16px 40px;color:#6f6b64;font-size:12px}
+@media(max-width:819px){.foot{padding-bottom:110px}}
+.modal-bg{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.72);display:none;align-items:flex-end;justify-content:center;padding:0}
+.modal-bg.on{display:flex}
+.modal{background:var(--panel);border:1px solid var(--line);width:100%;max-width:680px;max-height:92vh;overflow:auto;border-radius:22px 22px 0 0;padding:22px 20px calc(24px + env(safe-area-inset-bottom));position:relative;animation:up .25s ease}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@media(min-width:720px){.modal-bg{align-items:center;padding:20px}.modal{border-radius:22px}}
+.x{position:absolute;top:12px;right:12px;width:36px;height:36px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);cursor:pointer;font-size:18px;line-height:1}
+.modal h2{font-size:34px;padding-right:40px}
+</style>
+
+<header class="top">
+ <div class="top-in">
+  <a class="brand" href="#watch" aria-label="Big Red Volleyball HQ home">
+   <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="#d00000" stroke="#fdf2d0" stroke-width="2"/><path d="M20 2c0 10 6 16 16 18M20 2c-3 8-10 13-17 12M4 28c8-1 14 2 17 10M36 28c-8-1-12 2-15 10" fill="none" stroke="#fdf2d0" stroke-width="1.8" stroke-linecap="round"/></svg>
+   <span><b>Big Red <i>Volleyball</i></b><small>Husker fan HQ · unofficial</small></span>
+  </a>
+  <nav class="dnav" aria-label="Sections">
+   <a href="#watch" data-tab="watch">Watch</a><a href="#replays" data-tab="replays">Replays</a><a href="#seasons" data-tab="seasons">Seasons</a><a href="#roster" data-tab="roster">Roster</a>
+  </nav>
+  <button class="ibtn" id="btn-update" aria-label="Update data">&#10227; <span class="u-t">Update</span><span class="dot" id="upd-dot" hidden></span></button>
+  <button class="ibtn" id="btn-gear" aria-label="YouTube settings" hidden>&#9881;</button>
+ </div>
+</header>
+
+<nav class="bnav" aria-label="Sections">
+ <a href="#watch" data-tab="watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M10 9.5l5 2.5-5 2.5z" fill="currentColor"/></svg>Watch</a>
+ <a href="#replays" data-tab="replays"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M10 9l5 3-5 3z" fill="currentColor"/></svg>Replays</a>
+ <a href="#seasons" data-tab="seasons"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Seasons</a>
+ <a href="#roster" data-tab="roster"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-3.5 3-6 7-6s7 2.5 7 6"/><path d="M17 5a3.5 3.5 0 0 1 0 7M19 14c2 .8 3 2.6 3 5"/></svg>Roster</a>
+</nav>
+
+<main>
+
+<!-- ============ WATCH ============ -->
+<section class="view" id="v-watch">
+<style>
+.hero{position:relative;overflow:hidden;border-radius:24px;border:1px solid #4a0d0d;padding:26px 22px;background:linear-gradient(135deg,#a80000 0%,#5b0000 55%,#1a0505 100%)}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:300px;height:300px;border-radius:50%;border:34px solid rgba(253,242,208,.07)}
+.hero::before{content:"";position:absolute;right:30px;bottom:-110px;width:240px;height:240px;border-radius:50%;border:22px solid rgba(253,242,208,.05)}
+.live-tag{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;background:rgba(0,0,0,.35);padding:6px 12px;border-radius:999px}
+.live-tag i{width:9px;height:9px;border-radius:50%;background:#ff4d4d;animation:pulse 1.4s infinite}
+.live-tag.off i{background:#8c8c8c;animation:none}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,77,77,.7)}100%{box-shadow:0 0 0 12px rgba(255,77,77,0)}}
+.hero h1{font-size:clamp(40px,9vw,76px);margin:14px 0 6px;font-weight:800;position:relative;z-index:1}
+.hero p{margin:0;max-width:560px;color:#f5d9d0;position:relative;z-index:1}
+.hero .acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;position:relative;z-index:1}
+.score-line{display:flex;align-items:center;gap:14px;margin-top:14px;position:relative;z-index:1;flex-wrap:wrap}
+.score-line .big{font-family:var(--disp);font-weight:800;font-size:54px;line-height:1}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.stat b{display:block;font-family:var(--disp);font-size:40px;line-height:1;font-weight:800}
+.stat span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.stat b em{font-style:normal;color:var(--scarlet-hi)}
+.res-grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));margin-top:14px}
+.vid{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0;display:block;width:100%}
+.vid:hover{border-color:var(--scarlet-hi)}
+.vid img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#222}
+.vid div{padding:10px 12px;font-size:13px;font-weight:600;line-height:1.3}
+.vid small{display:block;color:var(--muted);font-weight:500;margin-top:3px}
+.where{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.where div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:13px 15px}
+.where b{font-family:var(--disp);font-size:22px;letter-spacing:.03em;text-transform:uppercase;display:block}
+.where span{font-size:12.5px;color:var(--muted)}
+.banner{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:rgba(253,242,208,.08);border:1px solid rgba(253,242,208,.3);border-radius:14px;padding:12px 16px;margin-bottom:14px}
+</style>
+<div id="banner"></div>
+<div id="hero"></div>
+
+<div class="sec-h"><div><h2>Find the live stream</h2><p>Searches YouTube for Nebraska volleyball streams happening right now.</p></div></div>
+<div class="card">
+ <div class="chips" id="live-actions"></div>
+ <div id="live-results"></div>
+ <p class="note" style="margin:14px 0 0" id="live-note"></p>
+</div>
+
+<div class="sec-h"><div><h2>Where to watch</h2><p>Many matches air on TV or B1G+ rather than YouTube. These are the outlets listed on huskers.com for recent matches.</p></div></div>
+<div class="where">
+ <div><b>Big Ten Network</b><span>Regular-season conference matches, with a stream in the FOX Sports app.</span></div>
+ <div><b>FOX / FS1</b><span>Showcase matches, like the 2026 Texas match in Las Vegas.</span></div>
+ <div><b>B1G+</b><span>Streaming home for matches not on national TV, shared with Nebraska Public Media.</span></div>
+ <div><b>ESPN+</b><span>NCAA Tournament first and second rounds.</span></div>
+ <div><b>TNT Sports</b><span>Spikes Under the Lights, AT&amp;T Stadium.</span></div>
+ <div><b>Huskers Radio Network</b><span>Live audio with John Baylor and Lauren (Cook) West, on Huskers.com and the Huskers app.</span></div>
+</div>
+
+<div class="sec-h"><div><h2>Season snapshot</h2><p id="snap-sub"></p></div></div>
+<div class="grid g4" id="snap"></div>
+</section>
+
+<!-- ============ REPLAYS ============ -->
+<section class="view" id="v-replays">
+<style>
+.search-row{display:flex;gap:10px}.search-row input{flex:1}
+.preset{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;text-align:left;cursor:pointer;display:block;width:100%;text-decoration:none;transition:.15s}
+.preset:hover{border-color:var(--scarlet-hi);transform:translateY(-2px)}
+.preset b{font-family:var(--disp);font-size:24px;text-transform:uppercase;letter-spacing:.02em;display:block;line-height:1.05}
+.preset span{font-size:12.5px;color:var(--muted)}
+.preset .yr{color:var(--scarlet-hi);font-family:var(--disp);font-size:15px;letter-spacing:.12em;font-weight:700}
+.mrow{display:flex;align-items:center;gap:12px;padding:11px 0;border-top:1px solid var(--line)}
+.mrow:first-child{border-top:0}
+.mrow .t{flex:1;min-width:0}.mrow .t b{display:block;font-size:14px}.mrow .t span{font-size:12px;color:var(--muted)}
+</style>
+<div class="sec-h" style="margin-top:6px"><div><h2>Watch previous games</h2><p>Search YouTube for full replays, highlights and classic matches.</p></div></div>
+<form class="search-row" id="rp-form"><input type="search" id="rp-q" placeholder="e.g. Nebraska vs Penn State 2026" aria-label="Search YouTube for a match"><button class="btn" type="submit">Search</button></form>
+<div id="rp-results"></div>
+
+<div class="sec-h"><div><h2>Classic matches</h2><p>Title runs and heartbreakers. Each opens a YouTube search for that match.</p></div></div>
+<div class="grid g3" id="presets"></div>
+
+<div class="sec-h"><div><h2>Latest results</h2><p>Jump from a result straight to its replay.</p></div></div>
+<div class="card" id="recent"></div>
+<p class="note" style="margin-top:12px">Video availability varies. The official Nebraska Athletics channel is at <a href="https://www.youtube.com/huskers" target="_blank" rel="noopener">youtube.com/huskers</a>, and the NCAA posts tournament replays on its own channel.</p>
+</section>
+
+<!-- ============ SEASONS ============ -->
+<section class="view" id="v-seasons">
+<style>
+.tl{overflow-x:auto;padding:6px 2px 4px;scrollbar-width:thin}
+.bars{display:flex;align-items:flex-end;gap:4px;height:150px;min-width:max-content;padding:22px 4px 0}
+.bar{position:relative;width:15px;border:0;padding:0;border-radius:4px 4px 0 0;background:#3a3a3d;cursor:pointer;transition:.15s}
+.bar:hover{filter:brightness(1.3)}
+.bar.runner{background:#a50e14}.bar.ff{background:#6c1a1d}.bar.champ{background:var(--scarlet-hi)}
+.bar.sel{outline:2px solid var(--cream);outline-offset:2px}
+.bar .star{position:absolute;top:-19px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--cream)}
+.axis{display:flex;gap:4px;min-width:max-content;padding:5px 4px 0;font-size:9.5px;color:var(--muted)}
+.axis span{width:15px;text-align:center;overflow:visible;white-space:nowrap}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.s-head{display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.s-head .yr{font-family:var(--disp);font-weight:800;font-size:clamp(56px,13vw,96px);line-height:.9}
+.s-head .yr em{font-style:normal;color:var(--scarlet-hi)}
+.dots{display:flex;gap:3px;flex-wrap:wrap;margin-top:12px}
+.dots i{width:11px;height:11px;border-radius:3px;background:var(--win)}.dots i.l{background:var(--loss)}.dots i.p{background:#3a3a3d}
+.game{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:8px;cursor:pointer;transition:.15s}
+.game:hover{border-color:var(--scarlet-hi);transform:translateX(2px)}
+.game .d{font-family:var(--disp);text-align:center;line-height:1}
+.game .d b{display:block;font-size:26px;font-weight:700}.game .d span{font-size:12px;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.game .o b{font-size:15.5px;display:block}.game .o span{font-size:12px;color:var(--muted)}
+.game .o em{font-style:normal;color:var(--scarlet-hi);font-weight:700;font-size:12px;margin-right:4px}
+.game .r{text-align:right}
+.res{display:inline-block;font-family:var(--disp);font-weight:800;font-size:22px;padding:2px 11px;border-radius:9px;min-width:70px;text-align:center}
+.res.W{background:rgba(83,209,139,.15);color:var(--win)}.res.L{background:rgba(255,107,107,.16);color:var(--loss)}.res.P{background:var(--panel2);color:var(--muted);font-size:15px;line-height:1.7}
+.game .r small{display:block;font-size:11px;color:var(--muted);margin-top:3px}
+.setbars{display:grid;gap:10px;margin:16px 0}
+.sb{display:grid;grid-template-columns:44px 1fr 62px;gap:10px;align-items:center;font-size:13px}
+.sb .tr{height:12px;border-radius:99px;background:#2d2d30;overflow:hidden;display:flex}
+.sb .tr i{display:block;height:100%}.sb .tr i.n{background:var(--scarlet-hi)}.sb .tr i.o{background:#8a8a8e}
+.sb b{font-family:var(--disp);font-size:20px;text-align:right}
+.mscore{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 4px;text-align:center}
+.mscore div{flex:1}.mscore b{font-family:var(--disp);font-size:70px;font-weight:800;line-height:1;display:block}
+.mscore span{font-family:var(--disp);font-size:20px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.mscore .w b{color:var(--cream)}.mscore .l b{color:#7a7a7e}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:14px 0}
+.kv div{background:var(--panel2);border-radius:12px;padding:10px 12px}.kv span{display:block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}.kv b{font-size:14px}
+</style>
+<div class="sec-h" style="margin-top:6px"><div><h2>Every season</h2><p>Wins by season since 1975. Tap a bar to open that year.</p></div></div>
+<div class="card" style="padding:12px 14px 14px">
+ <div class="tl" id="tl"><div class="bars" id="bars"></div><div class="axis" id="axis"></div></div>
+ <div class="legend"><span><i style="background:var(--scarlet-hi)"></i>National champion &#9733;</span><span><i style="background:#a50e14"></i>Runner-up</span><span><i style="background:#6c1a1d"></i>Final Four</span><span><i style="background:#3a3a3d"></i>Other</span></div>
+</div>
+<div id="season-panel" style="margin-top:20px"></div>
+</section>
+
+<!-- ============ ROSTER ============ -->
+<section class="view" id="v-roster">
+<style>
+.pcard{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px 16px 14px;cursor:pointer;text-align:left;overflow:hidden;transition:.15s;display:block;width:100%}
+.pcard:hover{border-color:var(--scarlet-hi);transform:translateY(-3px)}
+.pcard .no{position:absolute;right:10px;top:-8px;font-family:var(--disp);font-weight:800;font-size:92px;line-height:1;color:rgba(208,0,0,.9);letter-spacing:-.02em}
+.pcard .nm{font-family:var(--disp);font-size:27px;text-transform:uppercase;font-weight:700;line-height:1.02;margin-top:50px;position:relative}
+.pcard .meta{font-size:12.5px;color:var(--muted);margin-top:8px;position:relative}
+.pcard .pos{position:relative;margin-top:2px}
+.staff{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+.staff div{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 15px}
+.staff b{font-size:15px;display:block}.staff span{font-size:12px;color:var(--muted)}
+</style>
+<div class="sec-h" style="margin-top:6px"><div><h2 id="ros-h">Roster</h2><p id="ros-sub"></p></div></div>
+<div class="grid" style="gap:12px">
+ <input type="search" id="ro-q" placeholder="Search name, hometown, school or number" aria-label="Search the roster">
+ <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between">
+  <div class="chips" id="ro-pos"></div>
+  <select id="ro-sort" style="width:auto" aria-label="Sort roster"><option value="num">Sort: Number</option><option value="name">Sort: Name</option><option value="cls">Sort: Class</option><option value="ht">Sort: Height</option></select>
+ </div>
+</div>
+<div class="grid g3" id="ro-grid" style="margin-top:16px"></div>
+<div class="sec-h"><div><h2>Coaching staff</h2></div></div>
+<div class="staff" id="staff"></div>
+</section>
+
+</main>
+
+<div class="foot">Unofficial fan project, not affiliated with or endorsed by the University of Nebraska. Results and roster from huskers.com and news coverage. Records before 1981 include AIAW-era seasons. Check huskers.com for official stats.</div>
+
+<div class="modal-bg" id="m-bg"><div class="modal" id="m-body" role="dialog" aria-modal="true"></div></div>
+<div id="toast-host"></div>
+
+<script>
+/* =========================================================
+   DATA  (base data through the 2026 season; 2027+ arrives via Update)
+   ========================================================= */
+const BASE_YEAR = 2026;
+const AS_OF = 'Dec 23, 2026';
+const BASE_URL = 'https://huskers.com/sports/volleyball';
+
+// [year, record, conference, finish text, kind, note]
+const SEASONS_BASE = [
+ [2026,'34-1','17-0 Big Ten','NCAA Regional Final (Elite Eight)','e8','Big Ten regular-season and tournament champions'],
+ [2025,'33-1','20-0 Big Ten','NCAA Regional Final (Elite Eight)','e8','Perfect Big Ten season; 33-0 start'],
+ [2024,'33-3','19-1 Big Ten','NCAA Semifinals (Final Four)','ff','Shared Big Ten title with Penn State'],
+ [2023,'33-2','','NCAA Runner-Up','runner','Big Ten champions'],
+ [2022,'26-6','','NCAA Regional Semifinal (Sweet 16)','s16',''],
+ [2021,'26-8','15-4 Big Ten','NCAA Runner-Up','runner',''],
+ [2020,'16-3','14-2 Big Ten','NCAA Regional Semifinals','s16','Spring 2021 season'],
+ [2019,'28-5','17-3 Big Ten','NCAA Regional Final','e8',''],
+ [2018,'29-7','15-5 Big Ten','NCAA Runner-Up','runner',''],
+ [2017,'32-4','19-1 Big Ten','NCAA Champion','champ','Big Ten champions'],
+ [2016,'31-3','18-2 Big Ten','NCAA Semifinals','ff','Big Ten champions'],
+ [2015,'32-4','17-3 Big Ten','NCAA Champion','champ',''],
+ [2014,'23-10','14-6 Big Ten','NCAA Regional Final','e8',''],
+ [2013,'26-7','16-4 Big Ten','NCAA Regional Final','e8',''],
+ [2012,'26-7','15-5 Big Ten','NCAA Regional Final','e8',''],
+ [2011,'25-5','17-3 Big Ten','NCAA Second Round','early','Big Ten champions'],
+ [2010,'29-3','19-1 Big 12','NCAA Regional Semifinals','s16','Big 12 champions'],
+ [2009,'26-7','16-4 Big 12','NCAA Regional Final','e8',''],
+ [2008,'31-3','18-2 Big 12','NCAA Semifinals','ff','Big 12 champions'],
+ [2007,'30-2','19-1 Big 12','NCAA Regional Final','e8','Big 12 champions'],
+ [2006,'33-1','19-1 Big 12','NCAA Champion','champ','Big 12 champions'],
+ [2005,'33-2','19-1 Big 12','NCAA Runner-Up','runner','Big 12 champions'],
+ [2004,'30-2','20-0 Big 12','NCAA Regional Final','e8','Big 12 champions'],
+ [2003,'28-5','17-3 Big 12','NCAA Regional Semifinals','s16',''],
+ [2002,'31-2','20-0 Big 12','NCAA Regional Final','e8','Big 12 champions'],
+ [2001,'31-2','20-0 Big 12','NCAA Semifinals','ff','Big 12 champions'],
+ [2000,'34-0','20-0 Big 12','NCAA Champion','champ','Perfect season; Big 12 champions'],
+ [1999,'27-6','17-3 Big 12','NCAA Regional Semifinals','s16','Big 12 champions'],
+ [1998,'32-2','19-1 Big 12','NCAA Semifinals','ff','Big 12 champions'],
+ [1997,'27-7','16-4 Big 12','NCAA Regional Final','e8',''],
+ [1996,'30-4','19-1 Big 12','NCAA Semifinals','ff','Big 12 champions'],
+ [1995,'32-1','12-0 Big Eight','NCAA Champion','champ','First national title; Big Eight champions'],
+ [1994,'31-1','12-0 Big Eight','NCAA Regional Final','e8','Big Eight champions'],
+ [1993,'25-6','10-2 Big Eight','NCAA Second Round','early',''],
+ [1992,'22-6','12-0 Big Eight','NCAA Regional Semifinals','s16','Big Eight regular-season champions'],
+ [1991,'27-5','12-0 Big Eight','NCAA Regional Final','e8','Big Eight champions'],
+ [1990,'32-3','12-0 Big Eight','NCAA Semifinals','ff','Big Eight champions'],
+ [1989,'29-4','12-0 Big Eight','NCAA Runner-Up','runner','Big Eight champions'],
+ [1988,'28-5','11-1 Big Eight','NCAA Regional Semifinals','s16','Big Eight champions'],
+ [1987,'30-5','12-0 Big Eight','NCAA Regional Final','e8','Big Eight regular-season champions'],
+ [1986,'29-6','10-0 Big Eight','NCAA Runner-Up','runner','Big Eight champions'],
+ [1985,'28-3','10-0 Big Eight','NCAA Regional Final','e8','Big Eight champions'],
+ [1984,'27-4','10-0 Big Eight','NCAA Regional Final','e8','Big Eight champions'],
+ [1983,'29-4','10-0 Big Eight','NCAA First Round','early','Big Eight champions'],
+ [1982,'27-6','','NCAA Regional Semifinals','s16','Big Eight champions'],
+ [1981,'29-10','','Big Eight champions','na',''],
+ [1980,'35-15','','AIAW Regional Runner-Up','na','Big Eight champions'],
+ [1979,'41-8-3','','AIAW Regional Runner-Up','na','Big Eight champions'],
+ [1978,'35-25-2','','AIAW National Qualifier','na','Big Eight champions'],
+ [1977,'42-12-7','','AIAW Regional Semifinals','na','Big Eight champions'],
+ [1976,'49-13','','AIAW National Qualifier','na','Big Eight champions'],
+ [1975,'34-8','','AIAW Regional Runner-Up','na','']
+];
+function coachFor(y){ if(y===1975)return 'Pat Sullivan'; if(y>=1977&&y<=1999)return 'Terry Pettit'; if(y>=2000&&y<=2024)return 'John Cook'; if(y>=2025)return 'Dani Busboom Kelly'; return ''; }
+
+// 2026 game-by-game. kind: exh | non | conf | bt | ncaa
+// [date, opp, rank, site, location, W/L, setsFor, setsAgainst, [[nu,opp]...], kind, label, tv]
+const H='John Cook Arena (Devaney Center), Lincoln, NE';
+const G26 = [
+ ['2026-08-27','Florida',17,'N','AT&T Stadium, Arlington, TX','W',2,0,[[21,19],[21,18]],'exh','Spikes Under the Lights (exhibition)','TNT Sports'],
+ ['2026-08-27','SMU',11,'N','AT&T Stadium, Arlington, TX','W',2,0,[[21,12],[21,11]],'exh','Spikes Under the Lights (exhibition)','TNT Sports'],
+ ['2026-08-29','UNLV',null,'N','T-Mobile Arena, Las Vegas, NV','W',3,0,[[25,18],[25,15],[25,16]],'non','Players Era Volleyball Showcase','FS1'],
+ ['2026-08-30','Texas',2,'N','T-Mobile Arena, Las Vegas, NV','W',3,0,[[25,19],[25,19],[25,16]],'non','Players Era Volleyball Showcase','FOX'],
+ ['2026-09-02','South Dakota State',null,'A','First Bank & Trust Arena, Brookings, SD','W',3,0,[[25,18],[25,20],[25,15]],'non','',''],
+ ['2026-09-04','DePaul',null,'A','Wintrust Arena, Chicago, IL','W',3,0,[[25,19],[25,13],[25,15]],'non','',''],
+ ['2026-09-10','New Mexico',null,'H',H,'W',3,0,[[25,12],[25,13],[25,15]],'non','Ameritas Players Challenge',''],
+ ['2026-09-11','Baylor',20,'H',H,'W',3,0,[[25,20],[25,22],[26,24]],'non','Ameritas Players Challenge',''],
+ ['2026-09-12','Georgia Tech',null,'H',H,'W',3,1,[[24,26],[25,17],[25,18],[25,12]],'non','Ameritas Players Challenge',''],
+ ['2026-09-16','Creighton',20,'H','Pinnacle Bank Arena, Lincoln, NE','W',3,0,[[25,13],[25,13],[25,19]],'non','In-state rivalry',''],
+ ['2026-09-18','North Carolina',25,'H',H,'W',3,1,[[25,14],[20,25],[25,21],[25,10]],'non','',''],
+ ['2026-09-20','FGCU',null,'H',H,'W',3,1,[[25,10],[25,17],[25,27],[25,14]],'non','',''],
+ ['2026-09-23','Missouri',null,'H',H,'W',3,0,[[25,10],[25,17],[25,14]],'non','Rescheduled from Sept. 6 (Wrigley Field)',''],
+ ['2026-09-25','Rutgers',null,'H',H,'W',3,0,[[25,21],[25,22],[25,15]],'conf','Big Ten opener stretch','Nebraska Public Media / B1G+'],
+ ['2026-09-26','Ohio State',null,'H',H,'W',3,0,[[25,19],[25,10],[25,12]],'conf','','BTN / FOX Sports'],
+ ['2026-10-01','Penn State',16,'A','Rec Hall, University Park, PA','W',3,0,[[25,20],[25,17],[25,18]],'conf','',''],
+ ['2026-10-03','Maryland',null,'A','XFINITY Center, College Park, MD','W',3,0,[[25,13],[25,20],[25,15]],'conf','',''],
+ ['2026-10-08','Indiana',15,'A','Wilkinson Hall, Bloomington, IN','W',3,0,[[25,15],[25,19],[25,19]],'conf','',''],
+ ['2026-10-10','Wisconsin',7,'H',H,'W',3,0,[[25,23],[25,14],[25,20]],'conf','',''],
+ ['2026-10-15','Northwestern',null,'A','Welsh-Ryan Arena, Evanston, IL','W',3,0,[[25,17],[25,14],[25,15]],'conf','',''],
+ ['2026-10-17','Purdue',13,'H',H,'W',3,1,[[25,13],[20,25],[25,19],[25,14]],'conf','',''],
+ ['2026-10-22','UCLA',null,'H',H,'W',3,0,[[25,19],[25,11],[25,16]],'conf','',''],
+ ['2026-10-24','USC',null,'H',H,'W',3,0,[[25,12],[25,16],[25,13]],'conf','',''],
+ ['2026-10-30','Michigan',null,'A','Crisler Center, Ann Arbor, MI','W',3,1,[[26,28],[25,20],[25,20],[25,14]],'conf','',''],
+ ['2026-10-31','Michigan State',25,'A','Breslin Center, East Lansing, MI','W',3,1,[[21,25],[25,19],[25,17],[25,12]],'conf','',''],
+ ['2026-11-07','Oregon',12,'A','Matthew Knight Arena, Eugene, OR','W',3,0,[[25,13],[25,16],[25,20]],'conf','',''],
+ ['2026-11-08','Washington',18,'A','Alaska Airlines Arena, Seattle, WA','W',3,0,[[25,20],[25,13],[25,22]],'conf','Clinched a share of the Big Ten title',''],
+ ['2026-11-12','Illinois',25,'H',H,'W',3,0,[[25,23],[25,20],[25,12]],'conf','',''],
+ ['2026-11-14','Iowa',null,'H',H,'W',3,0,[[25,12],[25,15],[25,17]],'conf','',''],
+ ['2026-11-17','Minnesota',18,'H',H,'W',3,1,[[25,22],[25,13],[23,25],[25,17]],'conf','Regular-season finale',''],
+ ['2026-11-22','Indiana',23,'N','Fishers Event Center, Fishers, IN','W',3,0,[[25,21],[25,16],[25,18]],'bt','Big Ten Tournament quarterfinal',''],
+ ['2026-11-24','Purdue',12,'N','Fishers Event Center, Fishers, IN','W',3,1,[[21,25],[27,25],[25,11],[25,18]],'bt','Big Ten Tournament semifinal',''],
+ ['2026-11-25','Wisconsin',8,'N','Fishers Event Center, Fishers, IN','W',3,0,[[25,21],[25,10],[25,21]],'bt','Big Ten Tournament final',''],
+ ['2026-12-03','FDU',null,'H',H,'W',3,0,[[25,15],[25,13],[25,12]],'ncaa','NCAA Tournament, first round','ESPN+'],
+ ['2026-12-04','Miami (FL)',null,'H',H,'W',3,0,[[25,17],[25,20],[25,14]],'ncaa','NCAA Tournament, second round','ESPN+'],
+ ['2026-12-11','Texas',15,'H',H,'W',3,1,[[25,19],[18,25],[25,22],[25,13]],'ncaa','NCAA Regional semifinal (Sweet 16)',''],
+ ['2026-12-13','Penn State',9,'H',H,'L',2,3,[[22,25],[25,13],[24,26],[25,16],[12,15]],'ncaa','NCAA Regional final (Elite Eight)','']
+];
+const RECAPS = {
+ '2026-08-30':'https://huskers.com/news/2026/08/30/no-1-huskers-begin-season-with-sweep-of-unlv',
+ '2026-09-10':'https://huskers.com/news/2026/09/10/no-1-huskers-roll-to-sweep-in-home-opener',
+ '2026-12-03':'https://huskers.com/news/2026/12/03/no-1-huskers-sweep-knights-in-ncaa-first-round',
+ '2026-12-04':'https://huskers.com/news/2026/12/04/no-1-huskers-sweep-miami-to-advance-to-ncaa-regional',
+ '2026-12-13':'https://huskers.com/news/2026/12/13/no-1-huskers-fall-in-ncaa-regional-final',
+ '2025-12-14':'https://huskers.com/news/2025/12/15/nebraska-vb-recap-12-14-25',
+ '2023-12-17':'https://huskers.com/news/2023/12/17/vb-vs-texas-121723',
+ '2022-12-08':'https://huskers.com/news/2022/12/8/huskers-fall-to-oregon-in-five-sets',
+ '2019-12-14':'https://huskers.com/news/2019/12/14/huskers-season-comes-to-an-end-at-wisconsin'
+};
+
+// Key matches for earlier seasons (verified against huskers.com and news coverage)
+const KEY = {
+ 2025:[
+  {date:'2025-08-22',opp:'Pittsburgh',rank:3,site:'N',loc:'Pinnacle Bank Arena, Lincoln, NE',result:'W',sf:3,sa:1,label:'AVCA First Serve Showcase'},
+  {date:'2025-08-31',opp:'Kentucky',rank:7,site:'N',loc:'Nashville, TN',result:'W',sf:3,sa:2,label:'Broadway Block Party: rallied from down 0-2'},
+  {date:'2025-12-12',opp:'Kansas',site:'H',loc:H,result:'W',sf:3,sa:0,label:'NCAA regional semifinal (Sweet 16)'},
+  {date:'2025-12-14',opp:'Texas A&M',rank:6,site:'H',loc:H,result:'L',sf:2,sa:3,label:'NCAA regional final (Elite Eight). Nebraska won set 4, 37-35.'}],
+ 2024:[
+  {date:'2024-08-27',opp:'Kentucky',rank:9,site:'N',loc:'KFC Yum! Center, Louisville, KY',result:'W',sf:3,sa:1,label:'AVCA First Serve Showcase'},
+  {date:'2024-11-29',opp:'Penn State',rank:4,site:'A',loc:'Rec Hall, University Park, PA',result:'L',sf:1,sa:3,label:'Only regular-season loss in Big Ten play'},
+  {date:'2024-12-06',opp:'Florida A&M',site:'H',loc:H,result:'W',sf:3,sa:0,sets:[[25,3],[25,9],[25,17]],label:'NCAA first round'},
+  {date:'2024-12-07',opp:'Miami (FL)',rank:null,site:'H',loc:H,result:'W',sf:3,sa:0,sets:[[25,19],[25,14],[25,18]],label:'NCAA second round'},
+  {date:'2024-12-19',opp:'Penn State',rank:2,site:'N',loc:'KFC Yum! Center, Louisville, KY',result:'L',sf:2,sa:3,sets:[[25,23],[25,18],[23,25],[26,28],[13,15]],label:'NCAA semifinal (Final Four). Reverse sweep.'}],
+ 2023:[
+  {date:'2023-12-17',opp:'Texas',rank:2,site:'N',loc:'Amalie Arena, Tampa, FL',result:'L',sf:0,sa:3,sets:[[22,25],[14,25],[11,25]],label:'NCAA championship match'}],
+ 2022:[
+  {date:'2022-12-08',opp:'Oregon',rank:9,site:'N',loc:'KFC Yum! Center, Louisville, KY',result:'L',sf:2,sa:3,sets:[[25,14],[24,26],[25,22],[30,32],[11,15]],label:'NCAA regional semifinal (Sweet 16)'}],
+ 2019:[
+  {date:'2019-12-14',opp:'Wisconsin',site:'A',loc:'Wisconsin Field House, Madison, WI',result:'L',sf:0,sa:3,sets:[[18,25],[22,25],[19,25]],label:'NCAA regional final'}],
+ 2017:[
+  {date:'2017-12-14',opp:'Penn State',rank:1,site:'N',loc:'Sprint Center, Kansas City, MO',result:'W',sf:3,sa:2,label:'NCAA semifinal. Rallied from 1-2 down.'},
+  {date:'2017-12-16',opp:'Florida',site:'N',loc:'Sprint Center, Kansas City, MO',result:'W',sf:3,sa:1,label:'NCAA championship match. Fifth national title.'}],
+ 2015:[{date:'2015-12-19',opp:'Texas',site:'N',loc:'CenturyLink Center, Omaha, NE',result:'W',sf:3,sa:0,label:'NCAA championship match. Fourth national title.'}],
+ 2006:[{date:'2006-12-16',opp:'Stanford',site:'N',loc:'Qwest Center, Omaha, NE',result:'W',sf:3,sa:1,label:'NCAA championship match. Then-NCAA record crowd of 17,209.'}],
+ 2000:[{date:'2000-12-16',opp:'Wisconsin',site:'N',loc:'',result:'W',sf:3,sa:0,label:'NCAA championship match. Finished 34-0.'}]
+};
+// Level of confidence: dates for 2015, 2006 and 2000 title matches are approximate -> hidden unless known
+const APPROX_DATES = new Set(['2015-12-19','2006-12-16','2000-12-16']);
+
+const PLAYERS_BASE = [
+ {n:1,name:'Keri Leimbach',pos:'DS/L',ht:'5-4',cls:'Sophomore',home:'Lincoln, Neb.',school:'Lincoln Lutheran'},
+ {n:2,name:'Bergen Reilly',pos:'S',ht:'6-1',cls:'Senior',home:'Sioux Falls, S.D.',school:"O'Gorman"},
+ {n:3,name:'Virginia Adriano',pos:'OPP',ht:'6-5',cls:'Sophomore',home:'Turin, Italy',school:'Liceo Artistico Statale di Brera'},
+ {n:4,name:'Campbell Flynn',pos:'S',ht:'6-3',cls:'Sophomore',home:'Oakland, Mich.',school:'Mercy'},
+ {n:6,name:'Laney Choboy',pos:'DS/L',ht:'5-3',cls:'Senior',home:'Raleigh, N.C.',school:'Leesville Road'},
+ {n:8,name:'Kenna Cogill',pos:'MB',ht:'6-4',cls:'Sophomore',home:'Gilbert, Ariz.',school:'Perry'},
+ {n:10,name:'Olivia Mauch',pos:'DS/L',ht:'5-6',cls:'Junior',home:'Bennington, Neb.',school:'Bennington'},
+ {n:11,name:'Teraya Sigler',pos:'OH',ht:'6-3',cls:'Sophomore',home:'Scottsdale, Ariz.',school:'Horizon'},
+ {n:14,name:'Manaia Ogbechie',pos:'MB',ht:'6-3',cls:'Sophomore',home:'Santa Rosa Valley, Calif.',school:'Oaks Christian'},
+ {n:15,name:'Andi Jackson',pos:'MB',ht:'6-3',cls:'Senior',home:'Brighton, Colo.',school:'Brighton'},
+ {n:17,name:'Keoni Williams',pos:'MB',ht:'6-4',cls:'Freshman',home:'Fort Worth, Texas',school:'Eagle Mountain'},
+ {n:18,name:'Ryan Hunter',pos:'OPP',ht:'6-2',cls:'Sophomore',home:'Charlotte, N.C.',school:'Cox Mill'},
+ {n:20,name:'Jayden Robinson',pos:'OH',ht:'6-3',cls:'Freshman',home:'Missouri City, Texas',school:'Ridge Point'},
+ {n:21,name:'Skyler Pierce',pos:'OH',ht:'6-2',cls:'Junior',home:'Lenexa, Kan.',school:'Olathe Northwest'},
+ {n:23,name:'Gabby DiVita',pos:'OH',ht:'6-1',cls:'Freshman',home:'Grosse Pointe Farms, Mich.',school:'Grosse Pointe South'},
+ {n:27,name:'Harper Murray',pos:'OH',ht:'6-2',cls:'Senior',home:'Ann Arbor, Mich.',school:'Skyline'}
+];
+const STAFF_BASE = [
+ {name:'Dani Busboom Kelly',title:'Head Coach'},
+ {name:'Jaylen Reyes',title:'Associate Head Coach / Recruiting Coordinator'},
+ {name:'Kelly (Hunter) Natter',title:'Assistant Coach'},
+ {name:'Brennan Hagar',title:'Assistant Coach'}
+];
+const POS_NAME = {S:'Setter',OH:'Outside Hitter',OPP:'Opposite Hitter',MB:'Middle Blocker','DS/L':'DS / Libero'};
+
+const PRESETS = [
+ {yr:'2017',t:'Fifth national title',s:'Nebraska vs Florida, NCAA final, Kansas City',q:'Nebraska vs Florida 2017 NCAA volleyball national championship full match'},
+ {yr:'2015',t:'Title in Omaha',s:'Nebraska vs Texas, NCAA final',q:'Nebraska vs Texas 2015 NCAA volleyball national championship full match'},
+ {yr:'2006',t:'Record crowd, third title',s:'Nebraska vs Stanford in Omaha',q:'Nebraska vs Stanford 2006 NCAA volleyball championship'},
+ {yr:'2000',t:'The 34-0 season',s:'John Cook\u2019s first title team',q:'Nebraska volleyball 2000 national championship 34-0 Wisconsin'},
+ {yr:'2023',t:'Volleyball Day in Nebraska',s:'92,003 fans at Memorial Stadium vs Omaha',q:'Volleyball Day in Nebraska Memorial Stadium 92,003 highlights'},
+ {yr:'2023',t:'National championship match',s:'Nebraska vs Texas, Tampa',q:'Nebraska vs Texas 2023 NCAA volleyball championship full match'},
+ {yr:'2024',t:'Final Four reverse sweep',s:'Nebraska vs Penn State, Louisville',q:'Nebraska vs Penn State 2024 NCAA volleyball semifinal full match'},
+ {yr:'2025',t:'Elite Eight thriller',s:'Nebraska vs Texas A&M, 37-35 fourth set',q:'Nebraska vs Texas A&M 2025 NCAA volleyball regional final'},
+ {yr:'2026',t:'Big Ten Tournament champs',s:'Nebraska vs Wisconsin, Fishers',q:'Nebraska vs Wisconsin 2026 Big Ten volleyball tournament final'}
+];
+
+/* =========================================================
+   UTIL
+   ========================================================= */
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function pd(s){const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)}
+function fdate(s,long){const d=pd(s);return long?`${MON[d.getMonth()]} ${d.getDate()}, ${d.getFullYear()}`:`${MON[d.getMonth()]} ${d.getDate()}`}
+function todayStr(){const d=new Date();return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`}
+function toast(msg){const t=document.createElement('div');t.className='toast';t.textContent=msg;$('#toast-host').appendChild(t);setTimeout(()=>t.remove(),3400)}
+const LIMITED = (()=>{try{return window.self!==window.top||!!window.claude}catch(e){return true}})();
+let memKey='';
+function getKey(){try{return localStorage.getItem('bigred-yt-key')||memKey}catch(e){return memKey}}
+function setKey(k){memKey=k;try{localStorage.setItem('bigred-yt-key',k)}catch(e){}}
+function ytURL(q,live){return 'https://www.youtube.com/results?search_query='+encodeURIComponent(q)+(live?'&sp=EgJAAQ%253D%253D':'')}
+function ytBtn(label,q,o={}){
+  const cls='btn '+(o.cls||'ghost')+(o.sm?' sm':'');
+  if(!LIMITED&&getKey()) return `<button class="${cls}" data-yt="${esc(q)}" data-live="${o.live?1:0}" data-into="${esc(o.into||'')}">${label}</button>`;
+  return `<a class="${cls}" href="${esc(ytURL(q,o.live))}" target="_blank" rel="noopener">${label} &#8599;</a>`;
+}
+const LS={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* =========================================================
+   DATA LAYER: base + updates (overlay)
+   ========================================================= */
+let OVER={seasons:{},roster:null,updated:null};
+let dbDoc=null;
+function normGame(g){
+  if(!g||!g.opp||!/^\d{4}-\d{2}-\d{2}$/.test(g.date||''))return null;
+  const sets=(Array.isArray(g.sets)?g.sets:[]).map(s=>[+s[0],+s[1]]).filter(s=>Number.isFinite(s[0])&&Number.isFinite(s[1]));
+  let res=g.result==='W'||g.result==='L'?g.result:null;
+  let sf=Number.isFinite(+g.sf)&&g.sf!==null?+g.sf:null, sa=Number.isFinite(+g.sa)&&g.sa!==null?+g.sa:null;
+  if(res&&sets.length&&(sf===null||sa===null)){sf=sets.filter(s=>s[0]>s[1]).length;sa=sets.length-sf}
+  const site=['H','A','N'].includes(g.site)?g.site:'H';
+  const kind=['exh','non','conf','bt','ncaa'].includes(g.kind)?g.kind:'non';
+  return {date:g.date,opp:String(g.opp).slice(0,60),rank:g.rank?+g.rank:null,site,loc:String(g.loc||'').slice(0,90),result:res,sf,sa,sets,kind,label:String(g.label||'').slice(0,100),tv:String(g.tv||'').slice(0,60),time:String(g.time||'').slice(0,20)};
+}
+const GAMES = {}; // year -> games[], rebuilt by build()
+let SEASONS=[], PLAYERS=PLAYERS_BASE, STAFF=STAFF_BASE, ROSTER_YEAR=2026;
+function recordOf(games){const p=games.filter(g=>g.kind!=='exh'&&g.result);const w=p.filter(g=>g.result==='W').length;return {w,l:p.length-w,n:p.length}}
+function build(){
+  for(const k of Object.keys(GAMES))delete GAMES[k];
+  GAMES[2026]=G26.map(a=>normGame({date:a[0],opp:a[1],rank:a[2],site:a[3],loc:a[4],result:a[5],sf:a[6],sa:a[7],sets:a[8],kind:a[9],label:a[10],tv:a[11]}));
+  const list=SEASONS_BASE.map(a=>({year:a[0],rec:a[1],conf:a[2],finish:a[3],kind:a[4],note:a[5],coach:coachFor(a[0]),full:a[0]===2026,games:null}));
+  const byYear=new Map(list.map(s=>[s.year,s]));
+  for(const [y,ov] of Object.entries(OVER.seasons||{})){
+    const year=+y; const games=(ov.games||[]).map(normGame).filter(Boolean).sort((a,b)=>a.date.localeCompare(b.date));
+    let s=byYear.get(year);
+    if(!s){s={year,rec:'',conf:'',finish:'',kind:'na',note:'',coach:coachFor(year),full:false};list.push(s);byYear.set(year,s)}
+    if(games.length){GAMES[year]=games;s.full=true}
+    const r=recordOf(GAMES[year]||[]);
+    if(games.length&&r.n)s.rec=`${r.w}-${r.l}`;
+    ['rec','conf','finish','note','coach'].forEach(k=>{if(ov[k])s[k]=String(ov[k]).slice(0,120)});
+    if(['champ','runner','ff','e8','s16','early','na'].includes(ov.kind))s.kind=ov.kind;
+    s.updated=true;
+  }
+  for(const s of list){ if(!GAMES[s.year]&&KEY[s.year])s.key=KEY[s.year].map(normGame).filter(Boolean); }
+  SEASONS=list.sort((a,b)=>b.year-a.year);
+  if(OVER.roster&&OVER.roster.players&&OVER.roster.players.length){
+    PLAYERS=OVER.roster.players.map((p,i)=>({n:+p.n||0,name:String(p.name||'').slice(0,50),pos:POS_NAME[p.pos]?p.pos:'OH',ht:String(p.ht||''),cls:String(p.cls||''),home:String(p.home||''),school:String(p.school||'')})).filter(p=>p.name);
+    STAFF=(OVER.roster.staff&&OVER.roster.staff.length?OVER.roster.staff:STAFF_BASE).map(s=>({name:String(s.name||'').slice(0,50),title:String(s.title||'').slice(0,80)}));
+    ROSTER_YEAR=+OVER.roster.year||ROSTER_YEAR;
+  }else{PLAYERS=PLAYERS_BASE;STAFF=STAFF_BASE;ROSTER_YEAR=2026}
+}
+function wl(s){const m=String(s.rec).match(/^(\d+)-(\d+)/);return m?[+m[1],+m[2]]:[0,0]}
+function maxYear(){return SEASONS.length?SEASONS[0].year:BASE_YEAR}
+function allGames(){return Object.entries(GAMES).flatMap(([y,g])=>g.map(x=>({...x,year:+y})))}
+
+async function initStore(){
+  const raw=LS.get('bigred-overlay'); if(raw){try{OVER=Object.assign(OVER,JSON.parse(raw))}catch(e){}}
+  build(); renderAll();
+  try{
+    const c=window.claude&&window.claude.use?await window.claude.use('db'):null;
+    if(c){
+      dbDoc=c.doc('updates/overlay');
+      const snap=await dbDoc.get();
+      if(snap.exists&&snap.data().json){try{const o=JSON.parse(snap.data().json);if(!OVER.updated||(o.updated&&o.updated>=OVER.updated)){OVER=Object.assign({seasons:{},roster:null,updated:null},o);build();renderAll()}}catch(e){}}
+    }
+  }catch(e){}
+}
+async function saveOverlay(){
+  OVER.updated=new Date().toISOString();
+  const json=JSON.stringify(OVER);
+  LS.set('bigred-overlay',json);
+  let shared=false;
+  if(dbDoc){try{await dbDoc.set({json});shared=true}catch(e){}}
+  build();renderAll();
+  return shared;
+}
+
+/* =========================================================
+   ROUTER + MODAL
+   ========================================================= */
+const TABS=['watch','replays','seasons','roster'];
+function route(){
+  let t=(location.hash||'').replace('#','');if(!TABS.includes(t))t='watch';
+  TABS.forEach(x=>{$('#v-'+x).classList.toggle('on',x===t)});
+  $$('[data-tab]').forEach(a=>a.classList.toggle('on',a.dataset.tab===t));
+  if(t==='seasons')scrollBarsToSel();
+  window.scrollTo({top:0});
+}
+addEventListener('hashchange',route);
+function openModal(html){$('#m-body').innerHTML=`<button class="x" data-close aria-label="Close">&times;</button>`+html;$('#m-bg').classList.add('on');$('#m-body').scrollTop=0}
+function closeModal(){$('#m-bg').classList.remove('on')}
+$('#m-bg').addEventListener('click',e=>{if(e.target.id==='m-bg'||e.target.closest('[data-close]'))closeModal()});
+addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+
+/* =========================================================
+   YOUTUBE (in-page results when opened as a standalone app with an API key)
+   ========================================================= */
+async function ytSearch(q,live,into){
+  const host=$(into); if(!host)return;
+  host.innerHTML='<p class="note" style="margin-top:14px">Searching YouTube&hellip;</p>';
+  try{
+    const u='https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&maxResults=12&q='+encodeURIComponent(q)+(live?'&eventType=live':'')+'&key='+encodeURIComponent(getKey());
+    const r=await fetch(u);const j=await r.json();
+    if(j.error)throw new Error(j.error.message||'YouTube API error');
+    const items=j.items||[];
+    if(!items.length){host.innerHTML=`<p class="note" style="margin-top:14px">${live?'No live Nebraska volleyball streams right now.':'No videos found.'} ${ytBtn('Search on YouTube',q,{live,sm:1}).replace('data-yt','data-x')}</p>`;return}
+    host.innerHTML='<div class="res-grid">'+items.map(it=>{const th=(it.snippet.thumbnails.medium||it.snippet.thumbnails.default||{}).url||'';return `<button class="vid" data-vid="${esc(it.id.videoId)}" data-title="${esc(it.snippet.title)}"><img src="${esc(th)}" alt="" loading="lazy"><div>${esc(it.snippet.title)}<small>${esc(it.snippet.channelTitle)}</small></div></button>`}).join('')+'</div>';
+  }catch(e){host.innerHTML=`<p class="note" style="margin-top:14px;color:#ffb3b3">${esc(e.message)}. Check your API key in settings, or use the YouTube links instead.</p>`}
+}
+function playVideo(id,title){
+  openModal(`<h2 style="font-size:24px;line-height:1.1">${esc(title)}</h2><div style="position:relative;aspect-ratio:16/9;margin-top:14px;border-radius:14px;overflow:hidden;background:#000"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0" style="position:absolute;inset:0;width:100%;height:100%;border:0" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen title="${esc(title)}"></iframe></div><p style="margin:14px 0 0"><a class="btn ghost sm" href="https://www.youtube.com/watch?v=${encodeURIComponent(id)}" target="_blank" rel="noopener">Open on YouTube &#8599;</a></p>`);
+}
+document.addEventListener('click',e=>{
+  const y=e.target.closest('[data-yt]');if(y){ytSearch(y.dataset.yt,y.dataset.live==='1',y.dataset.into||'#live-results');return}
+  const v=e.target.closest('[data-vid]');if(v){playVideo(v.dataset.vid,v.dataset.title);return}
+});
+
+/* =========================================================
+   WATCH
+   ========================================================= */
+function gameLine(g){return `${g.opp}${g.rank?' (#'+g.rank+')':''}`}
+function renderWatch(){
+  const today=todayStr(), games=allGames().filter(g=>g.kind!=='exh'||g.result===null).sort((a,b)=>a.date.localeCompare(b.date));
+  const tg=games.filter(g=>g.date===today);
+  const nx=games.filter(g=>g.date>today&&!g.result)[0];
+  const played=allGames().filter(g=>g.result&&g.date<=today).sort((a,b)=>a.date.localeCompare(b.date));
+  const last=played[played.length-1];
+  let h='';
+  if(tg.length){
+    const g=tg[0];
+    h=`<div class="hero"><span class="live-tag"><i></i>Match day</span><h1>Nebraska vs ${esc(g.opp)}</h1><p>${g.rank?'#'+g.rank+' ':''}${esc(g.opp)} &middot; ${esc(g.loc||'Location TBA')}${g.time?' &middot; '+esc(g.time):''}${g.tv?' &middot; '+esc(g.tv):''}</p>${g.result?`<div class="score-line"><span class="big">${g.result==='W'?'W':'L'} ${g.sf}-${g.sa}</span></div>`:''}<div class="acts">${ytBtn('Find the live stream',`Nebraska volleyball vs ${g.opp} live`,{live:1,cls:'cream'})}<button class="btn ghost" id="b-score">Check latest score</button></div><div id="score-out" class="note" style="margin-top:12px;position:relative;z-index:1;color:#f5d9d0"></div></div>`;
+  }else if(nx){
+    const days=Math.round((pd(nx.date)-pd(today))/864e5);
+    h=`<div class="hero"><span class="live-tag off"><i></i>Next up &middot; ${days===1?'tomorrow':'in '+days+' days'}</span><h1>Nebraska vs ${esc(nx.opp)}</h1><p>${fdate(nx.date,1)}${nx.time?' &middot; '+esc(nx.time):''} &middot; ${esc(nx.loc||'Location TBA')}${nx.tv?' &middot; '+esc(nx.tv):''}</p><div class="acts">${ytBtn('Find the live stream',`Nebraska volleyball vs ${nx.opp} live`,{live:1,cls:'cream'})}</div></div>`;
+  }else if(last){
+    const y=last.year,s=SEASONS.find(x=>x.year===y);
+    h=`<div class="hero"><span class="live-tag off"><i></i>Offseason &middot; no match today</span><h1>${y} season in the books</h1><p>Final record <b>${esc(s?s.rec:'')}</b>${s&&s.finish?' &middot; '+esc(s.finish):''}. The ${y+1} schedule is usually announced in late May.</p><div class="score-line"><span class="big">${last.result} ${last.sf}-${last.sa}</span><span>${esc(gameLine(last))}<br><small>${fdate(last.date,1)}</small></span></div><div class="acts"><button class="btn cream" id="b-open-game">Last match details</button>${ytBtn('Watch the last match',`Nebraska volleyball vs ${last.opp} ${last.year}`,{})}<button class="btn ghost" data-open-update>Check for ${y+1} schedule</button></div></div>`;
+  }
+  $('#hero').innerHTML=h;
+  const og=$('#b-open-game');if(og)og.onclick=()=>openGame(last.year,last.date,last.opp);
+  const bs=$('#b-score');if(bs)bs.onclick=checkScore;
+  // update banner
+  const need=new Date().getFullYear()>maxYear()&&!OVER.seasons[new Date().getFullYear()];
+  $('#banner').innerHTML=need?`<div class="banner"><span><b>The ${new Date().getFullYear()} season is here.</b> Pull in the new schedule and roster.</span><button class="btn cream sm" data-open-update>Update now</button></div>`:'';
+  $('#upd-dot').hidden=!need;
+  // live finder
+  $('#live-actions').innerHTML=ytBtn('Search live streams now','Nebraska volleyball live',{live:1,cls:''})+ytBtn('Husker volleyball live','Huskers volleyball live stream',{live:1})+`<a class="btn ghost" href="https://www.youtube.com/huskers" target="_blank" rel="noopener">Official channel &#8599;</a>`;
+  $('#live-note').innerHTML=LIMITED?'Each button opens YouTube in a new tab, filtered to streams that are live right now. Open the downloadable app file to play streams inside this page.':(getKey()?'Results appear here and play in a pop-up player.':'Add a free YouTube Data API key in &#9881; settings to see live results here and play them in-page. Without a key, the buttons open YouTube.');
+  // snapshot
+  const cur=SEASONS.find(s=>GAMES[s.year]&&GAMES[s.year].some(g=>g.result))||SEASONS[0];
+  const gs=(GAMES[cur.year]||[]).filter(g=>g.kind!=='exh'&&g.result);
+  const titles=SEASONS.filter(s=>s.kind==='champ').length;
+  $('#snap-sub').textContent=`${cur.year} season`;
+  const cnt=k=>gs.filter(g=>g.site===k&&g.result==='W').length+'-'+gs.filter(g=>g.site===k&&g.result==='L').length;
+  const swp=gs.filter(g=>g.result==='W'&&g.sa===0).length;
+  $('#snap').innerHTML=[
+    [cur.rec||'-','Overall record'],[titles,'National titles'],[gs.length?cnt('H'):'-','Home record'],[gs.length?swp:'-','Sweeps (3-0)']
+  ].map(a=>`<div class="stat"><b>${esc(a[0])}</b><span>${a[1]}</span></div>`).join('');
+}
+async function getSample(){const c=window.claude&&window.claude.use?await window.claude.use('sample'):null;return c}
+async function checkScore(){
+  const out=$('#score-out');out.textContent='Asking Claude to check the web\u2026';
+  const smp=await getSample();if(!smp){out.textContent='Live score lookup needs the published app. Try the YouTube stream instead.';return}
+  const g=allGames().filter(x=>x.date===todayStr())[0];
+  try{
+    const r=await smp(`Use web search. What is the current or final score of today's Nebraska women's volleyball match against ${g?g.opp:'its opponent'} (date ${todayStr()})? Answer in one or two short sentences with the set count and current set score if live. If you cannot find it, say so.`,{webSearch:true,modelTier:'default'});
+    out.textContent=r.text;
+    if(r.sources&&r.sources.length){const p=document.createElement('div');p.style.marginTop='6px';r.sources.slice(0,3).forEach(s=>{if(/^https?:/.test(s.url)){const a=document.createElement('a');a.href=s.url;a.target='_blank';a.rel='noopener';a.textContent=s.title||s.url;a.style.marginRight='12px';p.appendChild(a)}});out.appendChild(p)}
+  }catch(e){out.textContent='Could not check right now.'}
+}
+
+/* =========================================================
+   REPLAYS
+   ========================================================= */
+function renderReplays(){
+  $('#presets').innerHTML=PRESETS.map(p=>`<a class="preset" href="${esc(ytURL(p.q))}" target="_blank" rel="noopener" data-q="${esc(p.q)}"><span class="yr">${p.yr}</span><b>${esc(p.t)}</b><span>${esc(p.s)}</span></a>`).join('');
+  const rec=allGames().filter(g=>g.result).sort((a,b)=>b.date.localeCompare(a.date)).slice(0,8);
+  $('#recent').innerHTML=rec.map(g=>`<div class="mrow"><span class="res ${g.result}" style="min-width:64px;font-size:18px">${g.result} ${g.sf}-${g.sa}</span><div class="t"><b>${esc(gameLine(g))}</b><span>${fdate(g.date,1)}${g.label?' &middot; '+esc(g.label):''}</span></div>${ytBtn('Replay',`Nebraska volleyball vs ${g.opp} ${g.date.slice(0,4)} full match`,{sm:1,into:'#rp-results'})}</div>`).join('')||'<p class="note">No results yet.</p>';
+}
+$('#presets').addEventListener('click',e=>{const a=e.target.closest('.preset');if(a&&!LIMITED&&getKey()){e.preventDefault();ytSearch(a.dataset.q,false,'#rp-results');window.scrollTo({top:0,behavior:'smooth'})}});
+$('#rp-form').addEventListener('submit',e=>{e.preventDefault();const q=$('#rp-q').value.trim()||'Nebraska volleyball full match';
+  if(!LIMITED&&getKey())ytSearch(q,false,'#rp-results');
+  else{$('#rp-results').innerHTML=`<p style="margin:14px 0 0">${ytBtn('Open YouTube results for &ldquo;'+esc(q)+'&rdquo;',q,{cls:''})}</p>`}
+});
+
+/* =========================================================
+   SEASONS
+   ========================================================= */
+let selYear=2026;
+function renderBars(){
+  const max=Math.max(...SEASONS.map(s=>wl(s)[0]),30);
+  const asc=[...SEASONS].sort((a,b)=>a.year-b.year);
+  $('#bars').innerHTML=asc.map(s=>{const w=wl(s)[0];const hh=Math.max(6,Math.round(w/max*118));return `<button class="bar ${s.kind==='champ'?'champ':s.kind==='runner'?'runner':s.kind==='ff'?'ff':''} ${s.year===selYear?'sel':''}" style="height:${hh}px" data-y="${s.year}" aria-label="${s.year}: ${esc(s.rec)}" title="${s.year}: ${esc(s.rec)}${s.finish?' · '+esc(s.finish):''}">${s.kind==='champ'?'<span class="star">&#9733;</span>':''}</button>`}).join('');
+  $('#axis').innerHTML=asc.map(s=>`<span>${s.year%5===0?"'"+String(s.year).slice(2):''}</span>`).join('');
+}
+function scrollBarsToSel(){const b=$('.bar.sel');const tl=$('#tl');if(b&&tl)tl.scrollLeft=b.offsetLeft-tl.clientWidth/2}
+$('#bars').addEventListener('click',e=>{const b=e.target.closest('.bar');if(b){selYear=+b.dataset.y;fl='all';renderSeasons()}});
+let fl='all';
+function gameRow(g,year){
+  const d=pd(g.date),done=!!g.result;
+  const sets=g.sets&&g.sets.length?g.sets.map(s=>s[0]+'-'+s[1]).join(', '):'';
+  const site=g.site==='H'?'vs':g.site==='A'?'at':'vs (neutral)';
+  const showDate=!APPROX_DATES.has(g.date);
+  return `<button class="game" data-g="${year}|${g.date}|${esc(g.opp)}"><div class="d"><b>${showDate?d.getDate():'&ndash;'}</b><span>${showDate?MON[d.getMonth()]:year}</span></div><div class="o"><b>${g.rank?`<em>#${g.rank}</em>`:''}${site==='at'?'at ':''}${esc(g.opp)}</b><span>${esc(g.label||{conf:'Big Ten',non:'Non-conference',exh:'Exhibition',bt:'Big Ten Tournament',ncaa:'NCAA Tournament'}[g.kind]||'')}</span></div><div class="r">${done?`<span class="res ${g.result}">${g.result} ${g.sf}-${g.sa}</span><small>${esc(sets)}</small>`:`<span class="res P">${g.time?esc(g.time):'Upcoming'}</span>`}</div></button>`;
+}
+function renderSeasons(){
+  renderBars();
+  const s=SEASONS.find(x=>x.year===selYear)||SEASONS[0];selYear=s.year;
+  const [w,l]=wl(s);
+  const games=GAMES[s.year]||null;
+  let h=`<div class="card"><div class="s-head"><div><div class="eyebrow">${esc(s.coach?'Head coach '+s.coach:'Season')}</div><div class="yr">${s.year===2020?'2020<em>&ndash;21</em>':s.year}</div></div><div style="text-align:right"><div style="font-family:var(--disp);font-size:54px;font-weight:800;line-height:1">${esc(s.rec||'TBD')}</div><div class="note">${esc(s.conf||'')}</div></div></div>
+  <div class="chips" style="margin-top:14px">${s.finish?`<span class="pill ${s.kind==='champ'?'gold':'red'}">${s.kind==='champ'?'&#9733; ':''}${esc(s.finish)}</span>`:''}${s.note?`<span class="pill">${esc(s.note)}</span>`:''}${s.updated?'<span class="pill">Updated data</span>':''}</div>`;
+  if(games){
+    const rg=games.filter(g=>g.kind!=='exh');
+    h+=`<div class="dots" aria-label="Win loss strip">${rg.map(g=>`<i class="${g.result==='L'?'l':g.result?'':'p'}" title="${esc(g.opp)}"></i>`).join('')}</div>`;
+  }
+  h+='</div>';
+  if(games){
+    const rg=games.filter(g=>g.result&&g.kind!=='exh');
+    const sw=rg.reduce((a,g)=>a+g.sf,0),sl=rg.reduce((a,g)=>a+g.sa,0);
+    const pf=rg.reduce((a,g)=>a+g.sets.reduce((x,t)=>x+t[0],0),0),pa=rg.reduce((a,g)=>a+g.sets.reduce((x,t)=>x+t[1],0),0);
+    const hw=k=>rg.filter(g=>g.site===k&&g.result==='W').length+'-'+rg.filter(g=>g.site===k&&g.result==='L').length;
+    h+=`<div class="grid g4" style="margin-top:14px">${[[sw+'-'+sl,'Sets (W-L)'],[rg.length?(pf-pa>=0?'+':'')+((pf-pa)/Math.max(1,sw+sl)).toFixed(1):'-','Avg set margin'],[hw('H')+' / '+hw('A')+' / '+hw('N'),'Home / Away / Neutral'],[rg.filter(g=>g.result==='W'&&g.sa===0).length,'Sweeps']].map(a=>`<div class="stat"><b>${esc(a[0])}</b><span>${a[1]}</span></div>`).join('')}</div>`;
+    const F=[['all','All'],['conf','Big Ten'],['non','Non-conf'],['post','Postseason'],['H','Home'],['A','Away'],['N','Neutral'],['L','Losses']];
+    h+=`<div class="sec-h"><div><h2>Game results</h2><p>Tap a game for the full set-by-set breakdown.</p></div></div><div class="chips" id="gf" style="margin-bottom:14px">${F.map(f=>`<button class="chip ${fl===f[0]?'on':''}" data-f="${f[0]}">${f[1]}</button>`).join('')}</div><div id="glist">`;
+    const filt=games.filter(g=>fl==='all'||(fl==='conf'&&g.kind==='conf')||(fl==='non'&&(g.kind==='non'||g.kind==='exh'))||(fl==='post'&&(g.kind==='bt'||g.kind==='ncaa'))||(fl==='L'&&g.result==='L')||g.site===fl);
+    h+=filt.map(g=>gameRow(g,s.year)).join('')||'<p class="note">No games match this filter.</p>';
+    h+='</div>';
+  }else{
+    h+=`<div class="sec-h"><div><h2>${s.key?'Key matches':'Season detail'}</h2><p>Game-by-game results are loaded for seasons you update. Full schedules for every season are on huskers.com.</p></div></div>`;
+    if(s.key)h+=s.key.map(g=>gameRow(g,s.year)).join('');
+    h+=`<div class="card" style="margin-top:10px;display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between"><span class="note">${s.year>=2024?'Full schedule and box scores for this season:':'Complete schedule and results for this season:'}</span><span class="chips"><a class="btn ghost sm" href="${BASE_URL}/schedule/season/${s.year}" target="_blank" rel="noopener">huskers.com schedule &#8599;</a>${ytBtn('Find replays',`Nebraska volleyball ${s.year} season highlights`,{sm:1,into:'#sp-results'})}</span></div><div id="sp-results"></div>`;
+  }
+  $('#season-panel').innerHTML=h;
+  scrollBarsToSel();
+}
+$('#season-panel').addEventListener('click',e=>{
+  const f=e.target.closest('[data-f]');if(f){fl=f.dataset.f;renderSeasons();return}
+  const g=e.target.closest('[data-g]');if(g){const [y,d,o]=g.dataset.g.split('|');openGame(+y,d,o)}
+});
+$('#recent').addEventListener('click',()=>{});
+function findGame(year,date,opp){const list=GAMES[year]||((SEASONS.find(s=>s.year===year)||{}).key)||[];return list.find(g=>g.date===date&&g.opp===opp)}
+function openGame(year,date,opp){
+  const g=findGame(year,date,opp);if(!g)return;
+  const won=g.result==='W',done=!!g.result;
+  const tot=g.sets.reduce((a,t)=>[a[0]+t[0],a[1]+t[1]],[0,0]);
+  const siteTxt={H:'Home',A:'Away',N:'Neutral site'}[g.site];
+  let h=`<div class="eyebrow">${esc(year)} &middot; ${esc(g.label||'')}</div><h2>${g.rank?'#'+g.rank+' ':''}${esc(g.opp)}</h2>`;
+  if(done){
+    h+=`<div class="mscore"><div class="${won?'w':'l'}"><b>${g.sf}</b><span>Nebraska</span></div><div style="flex:0;font-family:var(--disp);font-size:20px;color:var(--muted)">${won?'WIN':'LOSS'}</div><div class="${won?'l':'w'}"><b>${g.sa}</b><span>${esc(g.opp)}</span></div></div>`;
+    if(g.sets.length){
+      h+='<div class="setbars">'+g.sets.map((s,i)=>{const m=Math.max(s[0],s[1])||1;const sum=s[0]+s[1];return `<div class="sb"><span style="color:var(--muted)">Set ${i+1}</span><div class="tr"><i class="n" style="width:${s[0]/sum*100}%"></i><i class="o" style="width:${s[1]/sum*100}%"></i></div><b style="color:${s[0]>s[1]?'var(--cream)':'#8a8a8e'}">${s[0]}-${s[1]}</b></div>`}).join('')+'</div>';
+    }else h+='<p class="note">Set scores were not recorded for this match. See the official recap for the full box score.</p>';
+  }else h+=`<p style="margin:14px 0">Upcoming match.</p>`;
+  h+=`<div class="kv"><div><span>Date</span><b>${APPROX_DATES.has(g.date)?year:fdate(g.date,1)}</b></div><div><span>Site</span><b>${siteTxt}</b></div><div style="grid-column:1/-1"><span>Venue</span><b>${esc(g.loc||'TBA')}</b></div>${g.sets.length?`<div><span>Total points</span><b>${tot[0]}-${tot[1]}</b></div><div><span>Avg set margin</span><b>${((tot[0]-tot[1])/g.sets.length>=0?'+':'')}${((tot[0]-tot[1])/g.sets.length).toFixed(1)}</b></div>`:''}${g.tv?`<div style="grid-column:1/-1"><span>Broadcast</span><b>${esc(g.tv)}</b></div>`:''}</div>`;
+  h+=`<div class="chips" style="margin-top:6px">${ytBtn('Find the replay',`Nebraska volleyball vs ${g.opp} ${year} full match`,{cls:'',into:'#gm-results'})}${ytBtn('Highlights',`Nebraska volleyball vs ${g.opp} ${year} highlights`,{into:'#gm-results'})}${RECAPS[g.date]?`<a class="btn ghost" href="${esc(RECAPS[g.date])}" target="_blank" rel="noopener">Official recap &#8599;</a>`:`<a class="btn ghost" href="${BASE_URL}/schedule/season/${year}" target="_blank" rel="noopener">Schedule on huskers.com &#8599;</a>`}</div><div id="gm-results"></div>`;
+  openModal(h);
+}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-open-update]');if(t)openUpdate()});
+
+/* =========================================================
+   ROSTER
+   ========================================================= */
+let rq='',rpos='all',rsort='num';
+const CLS_ORD={Freshman:1,'Redshirt Freshman':1.5,Sophomore:2,Junior:3,Senior:4,Graduate:5,'Graduate Student':5};
+function htIn(h){const m=String(h).match(/(\d+)-(\d+)/);return m?+m[1]*12+ +m[2]:0}
+function renderRoster(){
+  $('#ros-h').textContent=ROSTER_YEAR+' Roster';
+  $('#ros-sub').textContent=`${PLAYERS.length} players${OVER.roster?' (updated)':' as of '+AS_OF}`;
+  const poss=['all',...Object.keys(POS_NAME)];
+  $('#ro-pos').innerHTML=poss.map(p=>`<button class="chip ${rpos===p?'on':''}" data-p="${p}">${p==='all'?'All':POS_NAME[p]}</button>`).join('');
+  let list=PLAYERS.filter(p=>(rpos==='all'||p.pos===rpos)&&(!rq||(p.name+' '+p.home+' '+p.school+' '+p.n+' '+p.cls).toLowerCase().includes(rq)));
+  list.sort((a,b)=>rsort==='name'?a.name.split(' ').slice(-1)[0].localeCompare(b.name.split(' ').slice(-1)[0]):rsort==='cls'?(CLS_ORD[b.cls]||0)-(CLS_ORD[a.cls]||0):rsort==='ht'?htIn(b.ht)-htIn(a.ht):a.n-b.n);
+  $('#ro-grid').innerHTML=list.map(p=>`<button class="pcard" data-n="${p.n}|${esc(p.name)}"><span class="no">${p.n}</span><div class="nm">${esc(p.name)}</div><div class="pos"><span class="pill red">${esc(POS_NAME[p.pos])}</span></div><div class="meta">${esc(p.ht)} &middot; ${esc(p.cls)}<br>${esc(p.home)}</div></button>`).join('')||'<p class="note">No players match.</p>';
+  $('#staff').innerHTML=STAFF.map(s=>`<div><b>${esc(s.name)}</b><span>${esc(s.title)}</span></div>`).join('');
+}
+$('#ro-q').addEventListener('input',e=>{rq=e.target.value.trim().toLowerCase();renderRoster()});
+$('#ro-sort').addEventListener('change',e=>{rsort=e.target.value;renderRoster()});
+$('#ro-pos').addEventListener('click',e=>{const c=e.target.closest('[data-p]');if(c){rpos=c.dataset.p;renderRoster()}});
+$('#ro-grid').addEventListener('click',e=>{
+  const c=e.target.closest('[data-n]');if(!c)return;
+  const [n,name]=c.dataset.n.split('|');const p=PLAYERS.find(x=>String(x.n)===n&&x.name===name);if(!p)return;
+  openModal(`<div class="eyebrow">#${p.n} &middot; ${esc(POS_NAME[p.pos])}</div><h2>${esc(p.name)}</h2><div class="kv"><div><span>Height</span><b>${esc(p.ht)}</b></div><div><span>Class</span><b>${esc(p.cls)}</b></div><div><span>Hometown</span><b>${esc(p.home)}</b></div><div><span>High school / previous</span><b>${esc(p.school)}</b></div></div><div class="chips">${ytBtn('Player highlights',`${p.name} Nebraska volleyball highlights`,{cls:'',into:'#pl-results'})}<a class="btn ghost" href="${BASE_URL}/roster" target="_blank" rel="noopener">Bio on huskers.com &#8599;</a></div><div id="pl-results"></div>`);
+});
+
+/* =========================================================
+   SETTINGS (API key)  — standalone app only
+   ========================================================= */
+if(!LIMITED){$('#btn-gear').hidden=false}
+$('#btn-gear').onclick=()=>{
+  openModal(`<h2>YouTube settings</h2><p class="note" style="margin:10px 0 14px">Add a free YouTube Data API v3 key to see live and replay results inside the app and play them in a pop-up player. Each search costs 100 of your 10,000 daily quota units. The key is stored only in this browser.</p><label class="f" for="yt-key">API key</label><input type="password" id="yt-key" autocomplete="off" placeholder="AIza..." value="${esc(getKey())}"><div class="chips" style="margin-top:14px"><button class="btn" id="yt-save">Save</button><button class="btn ghost" id="yt-clear">Remove key</button></div>`);
+  $('#yt-save').onclick=()=>{setKey($('#yt-key').value.trim());closeModal();renderAll();toast('Saved')};
+  $('#yt-clear').onclick=()=>{setKey('');closeModal();renderAll();toast('Key removed')};
+};
+
+/* =========================================================
+   UPDATE CENTER (2027 and beyond)
+   ========================================================= */
+const SCHEMA=`{
+ "season": {"year": 2027, "record": "W-L", "conf": "e.g. 17-3 Big Ten", "finish": "e.g. NCAA Champion", "kind": "champ|runner|ff|e8|s16|early|na", "note": ""},
+ "games": [ {"date":"YYYY-MM-DD","opp":"Opponent","rank":null,"site":"H|A|N","loc":"Venue, City, ST","result":"W|L|null","sets":[[25,20],[25,18],[25,15]],"kind":"exh|non|conf|bt|ncaa","label":"","tv":"","time":"7:00 PM CT"} ],
+ "roster": {"year": 2027, "players":[{"n":1,"name":"","pos":"S|OH|OPP|MB|DS/L","ht":"6-1","cls":"Freshman|Sophomore|Junior|Senior|Graduate","home":"City, ST","school":""}], "staff":[{"name":"","title":""}]}
+}`;
+function updPrompt(year,what){
+  return `Today is ${todayStr()}. Use web search, preferring huskers.com, to find the Nebraska Cornhuskers women's volleyball ${year} ${what==='roster'?'roster and coaching staff':'schedule and results'}.
+Return ONLY one JSON object, no commentary, using this shape (omit any top-level key you are not asked for):
+${SCHEMA}
+Rules: include every match on the schedule (future matches get "result": null and no sets). Only include set scores you actually found; never invent scores, rankings, venues or players. Use null or "" when unknown. "kind": exh=exhibition, non=non-conference, conf=Big Ten, bt=Big Ten Tournament, ncaa=NCAA Tournament. For the season object, fill record/finish only if the season is over. For ${what==='roster'?'the roster, return only the "roster" key':'the schedule, return only "season" and "games"'}.`;
+}
+function parseJSONLoose(t){const a=t.indexOf('{'),b=t.lastIndexOf('}');if(a<0||b<=a)throw new Error('No JSON found');return JSON.parse(t.slice(a,b+1))}
+let pending=null;
+function openUpdate(){
+  const defY=maxYear()>BASE_YEAR?maxYear():Math.max(new Date().getFullYear(),BASE_YEAR+1);
+  openModal(`<h2>Update the app</h2><p class="note" style="margin:10px 0 0">Data in the app runs through ${AS_OF}${OVER.updated?'. Last update applied '+new Date(OVER.updated).toLocaleDateString():''}. When the ${defY} schedule is published, pull it in below.</p>
+  <div class="sec-h" style="margin:22px 0 10px"><h2 style="font-size:24px">1. Refresh from the web</h2></div>
+  <div id="auto-box"><p class="note">Checking whether Claude web search is available&hellip;</p></div>
+  <div class="sec-h" style="margin:26px 0 10px"><h2 style="font-size:24px">2. Paste an update</h2></div>
+  <p class="note" style="margin:0 0 10px">Works anywhere. Copy the prompt, give it to any Claude chat with web search, then paste the JSON it returns.</p>
+  <div class="chips"><button class="btn ghost sm" id="cp-sched">Copy schedule prompt</button><button class="btn ghost sm" id="cp-roster">Copy roster prompt</button></div>
+  <textarea id="imp" placeholder='Paste JSON here' style="margin-top:12px" aria-label="Paste update JSON"></textarea>
+  <div class="chips" style="margin-top:10px"><button class="btn sm" id="imp-go">Preview</button></div>
+  <div id="preview"></div>
+  <div class="sec-h" style="margin:26px 0 10px"><h2 style="font-size:24px">3. Add a result by hand</h2></div>
+  <form id="man" class="grid" style="gap:10px"><div class="grid g2" style="gap:10px"><div><label class="f" for="m-y">Season</label><input type="number" id="m-y" value="${defY}"></div><div><label class="f" for="m-d">Date</label><input type="date" id="m-d" required></div><div><label class="f" for="m-o">Opponent</label><input type="text" id="m-o" required></div><div><label class="f" for="m-r">Their rank (optional)</label><input type="number" id="m-r" min="1" max="25"></div><div><label class="f" for="m-s">Site</label><select id="m-s"><option value="H">Home</option><option value="A">Away</option><option value="N">Neutral</option></select></div><div><label class="f" for="m-k">Type</label><select id="m-k"><option value="non">Non-conference</option><option value="conf">Big Ten</option><option value="bt">Big Ten Tournament</option><option value="ncaa">NCAA Tournament</option><option value="exh">Exhibition</option></select></div></div><div><label class="f" for="m-sets">Set scores, Nebraska first (blank if not played yet)</label><input type="text" id="m-sets" placeholder="25-20, 25-18, 25-15"></div><div><label class="f" for="m-l">Venue (optional)</label><input type="text" id="m-l"></div><div><button class="btn sm" type="submit">Add game</button></div></form>
+  <div class="sec-h" style="margin:26px 0 10px"><h2 style="font-size:24px">Saved updates</h2></div>
+  <div id="saved"></div>`);
+  renderSaved();
+  $('#m-d').addEventListener('change',e=>{if(e.target.value)$('#m-y').value=e.target.value.slice(0,4)});
+  $('#cp-sched').onclick=()=>copyText(updPrompt(defY,'schedule'));
+  $('#cp-roster').onclick=()=>copyText(updPrompt(defY,'roster'));
+  $('#imp-go').onclick=()=>{try{showPreview(parseJSONLoose($('#imp').value),[])}catch(e){$('#preview').innerHTML=`<p class="note" style="color:#ffb3b3;margin-top:10px">${esc(e.message)}</p>`}};
+  $('#man').onsubmit=async ev=>{ev.preventDefault();
+    const sets=$('#m-sets').value.split(',').map(s=>s.trim().match(/^(\d+)\s*[-\u2013]\s*(\d+)$/)).filter(Boolean).map(m=>[+m[1],+m[2]]);
+    const year=+$('#m-y').value;
+    const g={date:$('#m-d').value,opp:$('#m-o').value.trim(),rank:+$('#m-r').value||null,site:$('#m-s').value,kind:$('#m-k').value,loc:$('#m-l').value.trim(),sets,result:sets.length?(sets.filter(s=>s[0]>s[1]).length>sets.length/2?'W':'L'):null};
+    const cur=(OVER.seasons[year]&&OVER.seasons[year].games)||[];
+    OVER.seasons[year]=Object.assign({},OVER.seasons[year],{games:[...cur.filter(x=>!(x.date===g.date&&x.opp===g.opp)),g]});
+    selYear=year;fl='all';await saveOverlay();toast('Game added');renderSaved();$('#man').reset();$('#m-y').value=year;
+  };
+  // Auto section
+  getSample().then(async smp=>{
+    const box=$('#auto-box');if(!box)return;
+    let ok=false;try{ok=smp&&(await smp.limits()).webSearch}catch(e){}
+    if(!ok){box.innerHTML='<p class="note">Automatic web refresh only works in the Claude-hosted version of this app. Use the paste option or the manual form below instead.</p>';return}
+    box.innerHTML=`<p class="note" style="margin:0 0 10px">Claude searches huskers.com for the ${defY} schedule, results and roster. You review what it found before anything is saved.</p><div class="grid g2" style="gap:10px;margin-bottom:10px"><div><label class="f" for="a-y">Season</label><input type="number" id="a-y" value="${defY}"></div></div><div class="chips"><button class="btn sm" id="a-sched">Find schedule &amp; results</button><button class="btn ghost sm" id="a-roster">Find roster</button></div><div id="a-status" class="note" style="margin-top:10px"></div>`;
+    const run=async what=>{
+      const yr=+$('#a-y').value||defY;const st=$('#a-status');st.textContent='Searching the web. This can take up to a minute\u2026';$('#a-sched').disabled=$('#a-roster').disabled=true;
+      try{const r=await smp(updPrompt(yr,what),{webSearch:true,modelTier:'default',cache:false});st.textContent='';showPreview(parseJSONLoose(r.text),r.sources||[],yr)}
+      catch(e){st.textContent=(e&&e.code==='rate_limited')?'Rate limited. Try again in a few minutes.':'Could not complete the search. Try again, or use the paste option below.'}
+      $('#a-sched').disabled=$('#a-roster').disabled=false;
+    };
+    $('#a-sched').onclick=()=>run('schedule');$('#a-roster').onclick=()=>run('roster');
+  });
+}
+function copyText(t){
+  try{navigator.clipboard.writeText(t).then(()=>toast('Copied'),()=>fallbackCopy(t))}catch(e){fallbackCopy(t)}
+}
+function fallbackCopy(t){$('#imp').value=t;$('#imp').select();toast('Select and copy the text in the box')}
+function showPreview(obj,sources,yearHint){
+  const games=(obj.games||[]).map(normGame).filter(Boolean);
+  const year=+((obj.season&&obj.season.year)||(obj.roster&&obj.roster.year)||yearHint||(games[0]&&+games[0].date.slice(0,4)))||0;
+  const players=(obj.roster&&obj.roster.players)||[];
+  if(!year||(!games.length&&!players.length&&!obj.season)){$('#preview').innerHTML='<p class="note" style="color:#ffb3b3;margin-top:10px">Nothing usable was found. Nothing was changed.</p>';return}
+  const played=games.filter(g=>g.result).length;
+  pending={year,obj,games};
+  let h=`<div class="card" style="margin-top:12px"><b style="font-family:var(--disp);font-size:22px;text-transform:uppercase">Found for ${year}</b><p class="note" style="margin:6px 0 10px">${games.length?`${games.length} matches (${played} played, ${games.length-played} upcoming). `:''}${players.length?`${players.length} players. `:''}Review, then save. Claude can be wrong, so spot-check against huskers.com.</p>`;
+  if(games.length)h+='<div style="max-height:190px;overflow:auto;font-size:13px;border:1px solid var(--line);border-radius:10px;padding:8px 10px">'+games.slice(0,60).map(g=>`<div>${fdate(g.date)} &middot; ${esc(g.opp)} &middot; ${g.result?g.result+' '+g.sf+'-'+g.sa:'upcoming'}</div>`).join('')+'</div>';
+  if(players.length)h+='<div style="max-height:150px;overflow:auto;font-size:13px;border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-top:8px">'+players.slice(0,40).map(p=>`<div>#${esc(p.n)} ${esc(p.name)} &middot; ${esc(p.pos)}</div>`).join('')+'</div>';
+  const src=(sources||[]).filter(s=>/^https?:\/\//.test(s.url)).slice(0,4);
+  if(src.length)h+='<p class="note" style="margin:10px 0 0">Sources: '+src.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`).join(' &middot; ')+'</p>';
+  h+='<div class="chips" style="margin-top:12px"><button class="btn sm" id="pv-save">Save update</button></div></div>';
+  $('#preview').innerHTML=h;
+  $('#pv-save').onclick=async()=>{
+    const p=pending;if(!p)return;
+    if(p.games.length||p.obj.season){
+      const s=p.obj.season||{};
+      OVER.seasons[p.year]=Object.assign({},OVER.seasons[p.year],{games:p.games.length?p.games:(OVER.seasons[p.year]||{}).games,rec:s.record,conf:s.conf,finish:s.finish,kind:s.kind,note:s.note});
+    }
+    if(players.length)OVER.roster={year:p.year,players,staff:(p.obj.roster&&p.obj.roster.staff)||[]};
+    selYear=p.year;fl='all';const shared=await saveOverlay();pending=null;
+    toast(shared?'Saved for everyone with the link':'Saved on this device');
+    renderSaved();$('#preview').innerHTML='';
+  };
+}
+function renderSaved(){
+  const el=$('#saved');if(!el)return;
+  const ys=Object.keys(OVER.seasons||{});
+  el.innerHTML=(ys.length||OVER.roster?`<p class="note" style="margin:0 0 10px">${ys.map(y=>y+' season ('+((OVER.seasons[y].games||[]).length)+' matches)').join(', ')}${OVER.roster?(ys.length?', ':'')+OVER.roster.year+' roster ('+OVER.roster.players.length+' players)':''}</p>`:'<p class="note" style="margin:0 0 10px">No updates saved yet.</p>')+`<div class="chips"><button class="btn ghost sm" id="sv-copy">Copy backup JSON</button><button class="btn ghost sm" id="sv-reset">Remove all updates</button></div>`;
+  $('#sv-copy').onclick=()=>copyText(JSON.stringify(OVER));
+  $('#sv-reset').onclick=async()=>{OVER={seasons:{},roster:null,updated:null};LS.set('bigred-overlay','');if(dbDoc){try{await dbDoc.set({json:JSON.stringify(OVER)})}catch(e){}}build();renderAll();renderSaved();toast('Updates removed')};
+}
+$('#btn-update').onclick=openUpdate;
+
+/* =========================================================
+   BOOT
+   ========================================================= */
+function renderAll(){renderWatch();renderReplays();renderSeasons();renderRoster()}
+build();renderAll();route();initStore();
+</script>
+
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
