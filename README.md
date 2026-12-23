@@ -9,8 +9,12 @@ Not affiliated with or endorsed by the University of Nebraska. Data comes from h
 2. Repository **Settings > Pages > Build and deployment**: source **Deploy from a branch**, branch `main`, folder `/ (root)`.
 3. Your site will be at `https://<your-username>.github.io/<repo-name>/`.
 
-## YouTube in-page results (optional)
-Without a key, the Watch and Replays buttons open YouTube search results in a new tab. To see results inside the app and play them in a pop-up player, click the gear icon and paste a free YouTube Data API v3 key (Google Cloud Console > APIs & Services > YouTube Data API v3). The key is stored only in the visitor's browser. Restrict it to your site's URL in the Google Cloud console.
+## YouTube in-page results
+Without a key, the Watch and Replays buttons open YouTube search results in a new tab. With a key, results appear inside the app and play in a pop-up player.
+
+**Built-in key for every visitor:** open `config.js`, paste your YouTube Data API v3 key between the quotes, and commit. Because this file is public, restrict the key in Google Cloud Console (APIs & Services > Credentials): set **Application restrictions** to Websites with `https://<your-username>.github.io/*`, and **API restrictions** to YouTube Data API v3 only. All visitors share the key's daily quota (10,000 units; each search costs 100, about 100 searches a day).
+
+**Personal key:** a visitor can also click the gear icon and paste their own key. It is stored only in that browser and overrides the built-in key.
 
 ## Updating for 2027
 Edit the data at the top of the `<script>` in `index.html`:
